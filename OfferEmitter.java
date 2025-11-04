@@ -19,7 +19,7 @@ public class OfferEmitter {
 	public static void frequentCallerOfferEmitter(String msisdn) {
 		Profile userprofile = ProfileStore.profilesmap.get(msisdn);
 		int userCallDuration = userprofile.totalCallDuration;
-		if(userCallDuration > 3600) {
+		if(userCallDuration > 2000) {
 			Offer FrequentCallerOffer  = new Offer("Unlimited Calls Upgrade",msisdn,LocalDateTime.now().toString());
 			userprofile.offersIssued.add(FrequentCallerOffer);
 			userprofile.numOffersReceived += 1;

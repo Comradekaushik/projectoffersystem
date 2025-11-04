@@ -7,7 +7,7 @@ public class Application {
 		// Required number of threads = 4 
 		ProfileStore.loadData();
 //		System.out.println(ProfileStore.isdns.size());
-		int totalNumProfiles = ProfileStore.isdns.size();
+		int totalNumProfiles = ProfileStore.isdns.size(); 
 		int numProfileToProcessFor3Threads = totalNumProfiles / 4;
 		int numProfileToProcessFor1Thread = totalNumProfiles - (numProfileToProcessFor3Threads * 3);
 //		System.out.println(numProfileToProcessFor3Threads);
@@ -42,24 +42,34 @@ public class Application {
 		
 //		System.out.println(5);
 		
-		for(String str : ProfileStore.profilesmap.keySet()) {
+//		for(String str : ProfileStore.profilesmap.keySet()) {
+//			for(Offer ofr : ProfileStore.profilesmap.get(str).offersIssued) {
+//				System.out.println(ofr.toString());
+//				
+//			}
+//			
+//		}
+		
+		for(String str : ProfileStore.isdns) {
 			for(Offer ofr : ProfileStore.profilesmap.get(str).offersIssued) {
+				System.out.println("----------+-------------------------+------------------------------");
 				System.out.println(ofr.toString());
 				
 			}
 			
 		}
-		for (String str : OffersGenerated.highdatausageoffer) {
-			System.out.println(str);
-		}
-		for(String str: OffersGenerated.frequentcalleroffer) {
-			System.out.println(str);
-		}
-		for (String str : OffersGenerated.lowactivityengagementoffer) {
-			System.out.println(str);
-		}
+//		for (String str : OffersGenerated.highdatausageoffer) {
+//			System.out.println(str);
+//		}
+//		System.out.println("**");
+//		for(String str: OffersGenerated.frequentcalleroffer) {
+//			System.out.println(str);
+//		}
+//		for (String str : OffersGenerated.lowactivityengagementoffer) {
+//			System.out.println(str);
+//		}
 		
-		
+		  
 		
 		
 		
